@@ -1,0 +1,24 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "item": "minecraft:stone_sword"
+        },
+        {
+            "item": "minecraft:stone_pickaxe"
+        },
+        {
+            "item": "minecraft:stone_axe"
+        },
+        {
+            "item": "minecraft:stone_shovel"
+        },
+        {
+            "item": "minecraft:stone_hoe"
+        }
+    ],
+    "result": {
+        "item": "ketchupsaiot:stone_aiot",
+        "count": 1
+    }
+}

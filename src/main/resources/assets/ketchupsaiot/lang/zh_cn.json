@@ -1,0 +1,9 @@
+{
+    "item.ketchupsaiot.wooden_aiot": "木质全能工具",
+    "item.ketchupsaiot.stone_aiot": "石质全能工具",
+    "item.ketchupsaiot.iron_aiot": "铁质全能工具",
+    "item.ketchupsaiot.golden_aiot": "金质全能工具",
+    "item.ketchupsaiot.diamond_aiot": "钻石全能工具",
+    "item.ketchupsaiot.netherite_aiot": "下界合金全能工具",
+    "itemGroup.ketchupsaiot.aiot_tab": "全能工具"
+}

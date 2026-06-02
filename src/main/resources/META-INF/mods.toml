@@ -1,0 +1,28 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/JustKetchup-0412/KetchupsAIOT/issues"
+
+[[mods]]
+modId = "ketchupsaiot"
+version = "1.0.0"
+displayName = "Ketchup's All-In-One Tool"
+displayURL = "https://github.com/JustKetchup-0412/KetchupsAIOT"
+logoFile = "Logo.png"
+credits = "Thanks to the Minecraft Forge team, and all contributors."
+authors = "JustKetchup"
+description = "Ketchup's AIOT introduces a multi-functional composite tool that combines the power of a Pickaxe, Axe, Shovel, Hoe, and Sword into a single item!"
+
+[[dependencies.ketchupsaiot]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.ketchupsaiot]]
+modId = "forge"
+mandatory = true
+versionRange = "[47.1.0,)"
+ordering = "NONE"
+side = "BOTH"
